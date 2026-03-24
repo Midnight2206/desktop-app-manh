@@ -1,0 +1,25 @@
+{
+  "name": "desktop-app-ui",
+  "version": "1.0.0",
+  "description": "Fullstack Desktop App with React Frontend and ASP.NET Core Backend",
+  "workspaces": [
+    "frontend"
+  ],
+  "scripts": {
+    "dev": "cd frontend && npm run dev",
+    "build": "cd frontend && npm run build",
+    "lint": "cd frontend && npm run lint",
+    "preview": "cd frontend && npm run preview"
+  },
+  "keywords": [
+    "react",
+    "typescript",
+    "tailwindcss",
+    "shadcn",
+    "redux",
+    "aspnet-core",
+    "webview2"
+  ],
+  "author": "",
+  "license": "MIT"
+}

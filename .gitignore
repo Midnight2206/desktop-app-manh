@@ -1,0 +1,66 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Dependencies
+node_modules
+dist
+dist-ssr
+*.local
+
+# IDEs
+.vscode
+.idea
+.DS_Store
+*.swp
+*.swo
+*~
+.project
+.classpath
+.c9/
+*.launch
+.settings/
+*.sublime-workspace
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Build outputs
+build/
+obj/
+bin/
+*.dll
+*.exe
+*.so
+*.dylib
+*.out
+
+# .NET Core
+*.user
+*.suo
+*.sln.docstates
+.vs/
+.vscode/
+.vscode/settings.json
+.vscode/extensions.json
+*.cer
+*.csr
+*.crt
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+*.mdf
+*.ldf
+
+# OS
+Thumbs.db
+.DS_Store
